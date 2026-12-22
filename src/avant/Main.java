@@ -9,7 +9,7 @@ public class Main {
 		int jours = e.Retard(LocalDate.of(2026, 12, 18));
 		Penalite p = new Penalite();
 		
-		System.out.println("Jours de retard: " + jours+" DA");
+		System.out.println("Jours de retard: " + jours);
 		System.out.println("Penalite: " + p.calculPenalite("JOURNALIER",jours)+" DA");
 		System.out.println("Erreur de frappe: " + p.calculPenalite("JOURNALIERE",jours)+" DA");
 	}
